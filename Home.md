@@ -5,3 +5,4 @@ Welcome to the central knowledge internal documentation portal. Use the sidebar 
 ## Core Documentation Tracks
 - **Environment Setup:** Local workstation prerequisites and CLI verification.
 - **Deployment Checklist:** Mandatory pre-release verification steps before production rollout.
+- **Last Audited:** Q1 2027 Operations Review
